@@ -13,4 +13,5 @@
 * 4 binary inputs
 * 3 binary outputs (one as dry contact)
 
+
 All functions are configurable via ETS and can be active in parallel
